@@ -210,8 +210,8 @@ a:hover {
 }
 
 .site-logo img {
-  width: 5px;
-  height: 5px;
+  width: 15px;
+  height: 15px;
   object-fit: contain;
   flex-shrink: 0;
 }

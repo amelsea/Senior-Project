@@ -196,17 +196,24 @@ a:hover {
   align-items: center;
   gap: var(--space-sm);
 }
-
 .site-logo {
+  display: flex;
+  align-items: center;
   justify-self: center;
+  gap: 0.6rem;
 
   color: var(--color-text);
-
   font-family: var(--font-heading);
   font-size: 1.15rem;
   font-weight: 700;
-
   text-decoration: none;
+}
+
+.site-logo img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .menu-toggle,
